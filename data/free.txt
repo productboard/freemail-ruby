@@ -105,7 +105,6 @@ ados.fr
 adrenalinefreak.com
 advalvas.be
 aeiou.pt
-aemail4u.com
 aeneasmail.com
 afreeinternet.com
 africamail.com
@@ -617,8 +616,8 @@ cs.com
 csinibaba.hu
 cuemail.com
 cum.sborra.tk
-currently.com
 curio-city.com
+currently.com
 curtsmail.com
 cute-girl.com
 cuteandcuddly.com
@@ -1247,7 +1246,6 @@ homemail.com
 homestead.com
 homeworkcentral.com
 honduras.com
-hongkong.com
 hookup.net
 hoopsmail.com
 horrormail.com
@@ -3016,7 +3014,6 @@ maltesemail.com
 manager.de
 mancity.net
 mantrafreenet.com
-mantramail.com
 mantraonline.com
 marchmail.com
 mariah-carey.ml.org
@@ -3089,7 +3086,6 @@ mjfrogmail.com
 ml1.net
 mm.st
 mns.ru
-mobi.web.id
 mobilbatam.com
 mochamail.com
 mohammed.com
@@ -3177,7 +3173,6 @@ nafe.com
 nagpal.net
 nakedgreens.com
 name.com
-nameplanet.com
 nan.us.to
 nandomail.com
 naplesnews.net
@@ -3457,6 +3452,7 @@ playersodds.com
 playful.com
 plus.com
 plusmail.com.br
+pm.me
 pmail.net
 pobox.hu
 pobox.sk
@@ -3490,7 +3486,6 @@ posta.net
 posta.ro
 posta.rosativa.ro.org
 postaccesslite.com
-postafree.com
 postaweb.com
 postfach.cc
 postinbox.com
@@ -3524,10 +3519,9 @@ promessage.com
 prontomail.com
 prontomail.compopulus.net
 protestant.com
-protonmail.com
-protonmail.ch
 proton.me
-pm.me
+protonmail.ch
+protonmail.com
 prydirect.info
 psv-supporter.com
 ptd.net
